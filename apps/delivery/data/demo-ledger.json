@@ -1,0 +1,36 @@
+[
+  {
+    "type": "expectation",
+    "title": "Expectation logged",
+    "note": "Afternoon routes were expected to slip after the lunch peak.",
+    "at": "1970-01-01T08:05:00.000Z",
+    "metadata": {
+      "involved": [{ "name": "You", "role": "Expectation" }]
+    }
+  },
+  {
+    "type": "observation",
+    "title": "Observation added",
+    "note": "Deliveries stayed on schedule through the afternoon window.",
+    "at": "1970-01-01T12:30:00.000Z",
+    "metadata": {
+      "involved": [
+        { "name": "You", "role": "Observation" },
+        { "name": "Delivery", "role": "Voice agent", "icon": "i-lucide-audio-lines" }
+      ]
+    }
+  },
+  {
+    "type": "model-update",
+    "title": "Model updated",
+    "note": "Afternoon surge was weighted above baseline route time.",
+    "at": "1970-01-01T16:00:00.000Z",
+    "metadata": {
+      "involved": [
+        { "name": "Delivery", "role": "Insight engine", "icon": "i-lucide-brain-circuit" },
+        { "name": "Afternoon order surge", "role": "Signal", "icon": "i-lucide-circle-dot" },
+        { "name": "You", "role": "Model owner" }
+      ]
+    }
+  }
+]

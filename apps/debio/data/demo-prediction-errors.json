@@ -1,0 +1,9 @@
+[
+  {
+    "expected": "Low afternoon energy",
+    "observed": "Stable energy",
+    "insight": "Recovery capacity remained higher than expected. Morning light and sleep depth strengthened the system enough to offset the budget consumed by uncertainty.",
+    "budgetRating": "positive",
+    "signalKeys": ["sleep", "light", "uncertainty"]
+  }
+]

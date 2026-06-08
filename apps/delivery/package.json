@@ -1,0 +1,26 @@
+{
+  "name": "@dbio/delivery",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Delivery — debug your delivery budget",
+  "scripts": {
+    "dev": "TMPDIR=/tmp nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@dbio/core": "workspace:*",
+    "@dbio/pages-config": "workspace:*",
+    "@dbio/shell": "workspace:*",
+    "@nuxt/ui": "^4.8.2",
+    "nuxt": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "key": "morning-crew",
+    "name": "Morning crew coverage",
+    "note": "strengthened route windows before noon",
+    "category": "capacity",
+    "budgetRating": "positive"
+  },
+  {
+    "key": "hub-throughput",
+    "name": "Hub throughput",
+    "note": "restored sort lane flow",
+    "category": "infrastructure",
+    "budgetRating": "positive"
+  },
+  {
+    "key": "afternoon-surge",
+    "name": "Afternoon order surge",
+    "note": "consumed more driver capacity than forecast",
+    "category": "demand",
+    "budgetRating": "negative"
+  }
+]

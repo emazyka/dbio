@@ -1,0 +1,9 @@
+[
+  {
+    "expected": "Afternoon delivery delays",
+    "observed": "On-time afternoon deliveries",
+    "insight": "Route capacity remained higher than expected. Morning crew coverage and hub throughput strengthened the system enough to offset the budget consumed by the afternoon surge.",
+    "budgetRating": "positive",
+    "signalKeys": ["morning-crew", "hub-throughput", "afternoon-surge"]
+  }
+]

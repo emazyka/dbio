@@ -1,0 +1,36 @@
+[
+  {
+    "type": "expectation",
+    "title": "Expectation logged",
+    "note": "Afternoon energy was expected to drop.",
+    "at": "1970-01-01T08:05:00.000Z",
+    "metadata": {
+      "involved": [{ "name": "You", "role": "Expectation" }]
+    }
+  },
+  {
+    "type": "observation",
+    "title": "Observation added",
+    "note": "Energy remained stable after focused work.",
+    "at": "1970-01-01T12:30:00.000Z",
+    "metadata": {
+      "involved": [
+        { "name": "You", "role": "Observation" },
+        { "name": "DeBio", "role": "Voice agent", "icon": "i-lucide-audio-lines" }
+      ]
+    }
+  },
+  {
+    "type": "model-update",
+    "title": "Model updated",
+    "note": "Uncertainty was weighted above workload.",
+    "at": "1970-01-01T16:00:00.000Z",
+    "metadata": {
+      "involved": [
+        { "name": "DeBio", "role": "Insight engine", "icon": "i-lucide-brain-circuit" },
+        { "name": "Work uncertainty", "role": "Signal", "icon": "i-lucide-circle-dot" },
+        { "name": "You", "role": "Model owner" }
+      ]
+    }
+  }
+]

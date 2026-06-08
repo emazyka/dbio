@@ -1,0 +1,20 @@
+{
+  "name": "@dbio/shell",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared Nuxt workspace shell for DBio domain apps",
+  "main": "./nuxt.config.ts",
+  "exports": {
+    ".": "./nuxt.config.ts"
+  },
+  "dependencies": {
+    "@dbio/core": "workspace:*",
+    "@nuxt/ui": "^4.8.2",
+    "nuxt": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}

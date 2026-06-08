@@ -1,0 +1,23 @@
+[
+  {
+    "key": "sleep",
+    "name": "Sleep depth",
+    "note": "strengthened overnight recovery",
+    "category": "body",
+    "budgetRating": "positive"
+  },
+  {
+    "key": "light",
+    "name": "Morning light",
+    "note": "restored circadian signaling",
+    "category": "environment",
+    "budgetRating": "positive"
+  },
+  {
+    "key": "uncertainty",
+    "name": "Work uncertainty",
+    "note": "consumed more budget than workload",
+    "category": "psychological",
+    "budgetRating": "negative"
+  }
+]

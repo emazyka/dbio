@@ -1,0 +1,15 @@
+{
+  "name": "dbio",
+  "private": true,
+  "description": "DBio monorepo — signals, prediction error, and ledger for domain applications",
+  "packageManager": "pnpm@10.12.1",
+  "scripts": {
+    "dev:launch": "pnpm --filter @dbio/launch dev",
+    "dev:debio": "pnpm --filter @dbio/debio dev",
+    "dev:delivery": "pnpm --filter @dbio/delivery dev",
+    "build:debio": "pnpm --filter @dbio/debio build",
+    "build:delivery": "pnpm --filter @dbio/delivery build",
+    "bundle:pages": "node scripts/bundle-github-pages.mjs",
+    "typecheck": "pnpm --filter @dbio/core typecheck && pnpm --filter @dbio/launch typecheck && pnpm --filter @dbio/debio typecheck && pnpm --filter @dbio/delivery typecheck"
+  }
+}

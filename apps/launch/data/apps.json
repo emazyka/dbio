@@ -1,0 +1,20 @@
+[
+  {
+    "id": "debio",
+    "name": "DeBio",
+    "tagline": "Debug your body budget",
+    "description": "Track what consumed or replenished biological resources and where expectations diverged from reality.",
+    "path": "debio",
+    "theme": "emerald",
+    "devPort": 3000
+  },
+  {
+    "id": "delivery",
+    "name": "Delivery",
+    "tagline": "Debug your delivery budget",
+    "description": "Track route capacity, demand spikes, and crew load across your delivery operation.",
+    "path": "delivery",
+    "theme": "blue",
+    "devPort": 3001
+  }
+]
